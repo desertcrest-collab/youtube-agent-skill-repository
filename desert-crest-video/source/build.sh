@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+# Rebuilds the video from the photos and voice-over (about 1-2 minutes).
+# Needs: ffmpeg, python3 with pillow and numpy, and the Inter font (path set in render.py).
+set -euo pipefail
+cd "$(dirname "$0")"
+OUT="${1:-desert-crest-video.mp4}"
+mkdir -p seg
+python3 music.py
+pids=()
+for i in 0 1 2 3; do python3 render.py "$i" 4 & pids+=($!); done
+for p in "${pids[@]}"; do wait "$p"; done
+printf "file '%s'\n" seg/0?.mp4 > segments.txt
+ffmpeg -v error -y -i vo.mp3 -af "aresample=48000,aformat=channel_layouts=stereo,apad" -t 50 vo.wav
+ffmpeg -v error -y -f concat -i segments.txt -i vo.wav -i music.wav -filter_complex \
+"[1:a]asplit[v][k];[2:a]aresample=48000,volume=0.30[m];[m][k]sidechaincompress=threshold=0.03:ratio=3:attack=30:release=500[d];[v][d]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]" \
+-map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -t 50 -movflags +faststart "$OUT"
+echo "Wrote $OUT"

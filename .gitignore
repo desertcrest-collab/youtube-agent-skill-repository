@@ -1,0 +1,14 @@
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+# Python
+__pycache__/
+*.pyc
+# Video build output (recreated by build.sh)
+desert-crest-video/source/seg/
+desert-crest-video/source/*.wav
+desert-crest-video/source/*.mp4
+desert-crest-video/source/segments.txt
+stills.png
