@@ -4,10 +4,10 @@ W,H,FPS,END=1920,1080,30,50.0
 G=(0,84,56); F='/usr/share/fonts/opentype/inter/InterDisplay-'
 def font(w,s): return ImageFont.truetype(F+w+'.otf',s)
 # start, photo, vertical crop centre 0-1, zoom from, to
-S=[(0,'3d-design__006',.5,1.10,1.20),(3.05,'3d-design__013',.5,1.22,1.10),(6.25,'electra__100',.6,1.02,1.10),
+S=[(0,'3d-design__006',.5,1.10,1.20),(3.05,'3d-design__013',.5,1.22,1.10),(6.25,'wide-pool-pavilion',.6,1.02,1.10),
 (9.5,'3d-design__000',.5,1.02,1.12),(11.4,'3d-design__004',.5,1.08,1.14),(13.8,'3d-design__002',.5,1.14,1.20),(16.5,'3d-design__010',.55,1.12,1.22),
-(21.7,'gallery__106',.6,1.02,1.09),(22.65,'home__123',.55,1.08,1.02),(23.9,'our-process__144',.45,1.02,1.09),(24.8,'norton__133',.6,1.09,1.02),
-(25.8,'home__114',.5,1.02,1.09),(27.45,'common__032',.6,1.10,1.02),(29.55,'daniels__098',.6,1.02,1.09),(31.15,'roman__155',.55,1.09,1.02),(32.35,'urlea__158',.6,1.02,1.08),
+(21.7,'gallery__106',.6,1.02,1.09),(22.65,'home__123',.55,1.08,1.02),(23.9,'our-process__144',.45,1.02,1.09),(24.8,'wide-travertine-patio',.6,1.09,1.02),
+(25.8,'home__114',.5,1.02,1.09),(27.45,'common__032',.6,1.10,1.02),(29.55,'wide-pool-lounge',.6,1.02,1.09),(31.15,'wide-raised-pool',.55,1.09,1.02),(32.35,'wide-freeform-pool',.6,1.02,1.08),
 (33.4,'TEAM',.5,1,1),(39.6,'END',.5,1,1)]
 def im(n):
     import glob; return Image.open(glob.glob(f'img/{n}.*')[0]).convert('RGB')
