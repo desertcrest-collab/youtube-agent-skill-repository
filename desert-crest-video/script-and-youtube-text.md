@@ -44,3 +44,42 @@ Pools • Outdoor kitchens • Pergolas • Patios • Desert landscaping
 What would you add to your backyard first: a pool, a kitchen or shade?
 
 #PhoenixLandscaping #ScottsdaleAZ #BackyardDesign #PoolDesign #DesertLandscaping
+
+---
+
+# Pool ideas Reel (36 seconds)
+
+Files: `pool-ideas-reel.mp4`, `pool-ideas-cover.jpg`
+
+## Script
+
+Building a pool in Phoenix? Steal these five ideas before you dig.
+One. A spa that spills into the pool.
+Two. A tanning ledge, with loungers right in the water.
+Three. A water feature wall.
+Four. A fire pit, steps from the pool.
+And five. Color lighting, for after dark.
+New pool, or a renovation? Desert Crest shows you the design in 3D first.
+Save this for later. And call 623-780-8900 for your free estimate.
+
+## Instagram caption
+
+Building a pool in Phoenix? Save these 5 ideas before you dig. 💦
+
+1. Spillover spa
+2. Tanning ledge with in-water loungers
+3. Water feature wall
+4. Poolside fire pit
+5. Color lighting for after dark
+
+New pool or renovation, we show you the design in 3D first.
+📍 Phoenix and Scottsdale
+📞 Free estimate: 623-780-8900
+
+Which one would you pick: 1, 2, 3, 4 or 5?
+
+#PhoenixPools #PoolDesign #PoolRenovation #ScottsdaleAZ #BackyardDesign
+
+## YouTube Shorts
+
+Title: 5 Pool Ideas to Steal Before You Dig (Phoenix)
